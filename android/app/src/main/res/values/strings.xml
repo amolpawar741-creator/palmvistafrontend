@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">building-app</string>
+    <string name="title_activity_main">building-app</string>
+    <string name="package_name">building.palmvista.in</string>
+    <string name="custom_url_scheme">building.palmvista.in</string>
+</resources>
